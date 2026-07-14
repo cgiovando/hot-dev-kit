@@ -9,3 +9,6 @@ internal/
 # Env / secrets safety net
 .env
 .env.*
+
+# Local work log (never tracked)
+.timesheet-log.md
