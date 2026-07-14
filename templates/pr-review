@@ -1,0 +1,5 @@
+# .pr-review - orchestra policy-pack selection for this repo.
+# Template from hot-dev-kit: copy to the repo root as `.pr-review`.
+# Needed for forks/repos outside the `hotosm` GitHub org (the org-map already
+# routes hotosm/* to these packs). Later packs layer on top of earlier ones.
+hot-ai default

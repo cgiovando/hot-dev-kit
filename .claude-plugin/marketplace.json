@@ -1,0 +1,15 @@
+{
+  "name": "hot-dev-kit",
+  "owner": {
+    "name": "Cristiano Giovando",
+    "email": "cristiano.giovando@hotosm.org"
+  },
+  "description": "Reusable AI dev-assist kit for HOT projects (OpenAerialMap first). Operationalizes HOT's Responsible AI guide: advisory review, policy audit, disclosure conventions. Humans own every merge and deploy.",
+  "plugins": [
+    {
+      "name": "hot-dev",
+      "source": "./plugin",
+      "description": "Advisory reviewer subagents and audit/verify skills for HOT/OAM repos. AI review feeds human review; it never replaces it."
+    }
+  ]
+}

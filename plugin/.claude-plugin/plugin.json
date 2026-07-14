@@ -1,0 +1,12 @@
+{
+  "name": "hot-dev",
+  "displayName": "HOT Dev Kit",
+  "version": "0.1.0",
+  "description": "AI dev-assist capabilities for HOT projects: read-only advisory reviewer subagents, a risk-tier aware audit skill (deterministic checks + orchestra multi-model cross-review), and HOT disclosure conventions. Advisory only: never approves, blocks, merges, or deploys.",
+  "author": {
+    "name": "Cristiano Giovando",
+    "email": "cristiano.giovando@hotosm.org"
+  },
+  "repository": "https://github.com/cgiovando/hot-dev-kit",
+  "keywords": ["hot", "openaerialmap", "code-review", "ai-policy", "audit"]
+}

@@ -1,0 +1,11 @@
+# Internal working notes - never published (see also the global gitignore,
+# which keeps AGENTS.md / CLAUDE.md / PROJECT_NOTES.md local).
+internal/
+
+# OS / editor junk
+.DS_Store
+*.swp
+
+# Env / secrets safety net
+.env
+.env.*
